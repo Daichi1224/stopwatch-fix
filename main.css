@@ -1,0 +1,58 @@
+.count-box{
+   position: fixed; 
+   top:50px;
+   left:25px;
+   display: flex;
+   gap:5px
+}
+
+.counter{
+   position: fixed; 
+   top:80px;
+   left:5px;
+   display: flex;
+   gap:5px
+}
+
+.button-a{
+   width: 40px;
+   height: 20px;
+   background-color: rgb(201, 206, 201); 
+   display: flex; 
+   justify-content: center; 
+   align-items: center;
+   border: 0.5px solid black;
+   border-color: black;
+   border-radius: 2px;
+   font-size: 5px;
+}
+
+.button-b{
+   width: 40px;
+   height: 20px;
+   background-color: rgb(201, 206, 201); 
+   display: flex; 
+   justify-content: center; 
+   align-items: center;
+   border: 0.5px solid black;
+   border-color: black;
+   border-radius: 2px;
+   font-size: 5px;
+}
+
+.button-c{
+   width: 40px;
+   height: 20px;
+   background-color: rgb(201, 206, 201); 
+   display: flex; 
+   justify-content: center; 
+   align-items: center;
+   border: 0.5px solid black;
+   border-color: black;
+   border-radius: 2px;
+   font-size: 5px;
+}
+
+.js-toggle-btn.is-active {
+    background-color: #e3e2e2; 
+}
