@@ -33,7 +33,7 @@ startBtn.addEventListener('click', () => {
     startTime = Date.now() - elapsedTime; 
     timerId = setInterval(updateTime, 10); 
 
-    startBtn.disabled = true;
+    startBtn.disabled = false;
     stopBtn.disabled = false;
 });
 
